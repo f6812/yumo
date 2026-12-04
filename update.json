@@ -1,12 +1,12 @@
 {
-    "versionCode":  42,
-    "versionName":  "1.9.20",
-    "changelog":  "1. 全界面重设计：深色玻璃卡片 + BIRD 橙强调色，数据层级更清晰；2. 设置改为九宫格小卡，运营商切换配色与主界面统一；3. 背景改为图集自动轮播，移除背景选择入口；4. 应用用量支持真实 APP 图标，自定义日期改为应用内月历；5. 顶栏精简，套餐信息移入设置；6. 优化点击响应与更新日志展开逻辑",
-    "md5":  "a89aae34921270f167b85aac0650c369",
+    "versionCode":  43,
+    "versionName":  "1.9.21",
+    "changelog":  "1. 应用用量支持上传/下载分色：下载蓝、上传橙，汇总与每个应用都显示分色条；2. 应用用量改为显示全部应用，并使用系统真实图标；3. 移除全部弹窗的关闭按钮，点空白处即可关闭（日期选择器同样支持）；4. 修复每日用量历史缺失与月初环图标签显示问题；5. 其他界面细节优化",
+    "md5":  "e445b8a8b048e775a117154fd649fd1f",
     "urls":  [
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.20/bodao-v1.9.20.apk",
-                 "https://github.com/f6812/yumo/releases/download/v1.9.20/bodao-v1.9.20.apk",
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.20.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.20.apk"
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.21/bodao-v1.9.21.apk",
+                 "https://github.com/f6812/yumo/releases/download/v1.9.21/bodao-v1.9.21.apk",
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.21.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.21.apk"
              ]
 }
