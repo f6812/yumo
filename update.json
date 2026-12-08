@@ -1,12 +1,12 @@
 {
-    "versionCode":  43,
-    "versionName":  "1.9.21",
-    "changelog":  "1. 应用用量支持上传/下载分色：下载蓝、上传橙，汇总与每个应用都显示分色条；2. 应用用量改为显示全部应用，并使用系统真实图标；3. 移除全部弹窗的关闭按钮，点空白处即可关闭（日期选择器同样支持）；4. 修复每日用量历史缺失与月初环图标签显示问题；5. 其他界面细节优化",
-    "md5":  "e445b8a8b048e775a117154fd649fd1f",
+    "versionCode":  44,
+    "versionName":  "1.9.22",
+    "changelog":  "设置界面调整：运营商切换移到功能区上方。",
+    "md5":  "2c9f8283daab8ee9cc118e7e4d5f547a",
     "urls":  [
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.21/bodao-v1.9.21.apk",
-                 "https://github.com/f6812/yumo/releases/download/v1.9.21/bodao-v1.9.21.apk",
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.21.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.21.apk"
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.22/bodao-v1.9.22.apk",
+                 "https://github.com/f6812/yumo/releases/download/v1.9.22/bodao-v1.9.22.apk",
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.22.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.22.apk"
              ]
 }
