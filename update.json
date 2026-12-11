@@ -1,12 +1,12 @@
 {
-    "versionCode":  46,
-    "versionName":  "1.9.24",
-    "changelog":  "运营商切换确认改为应用内玻璃弹窗：渐变对勾徽标 + 旋转光弧，跟随主题配色，点空白/返回键可关闭；新增全局点击涟漪动效；背景亮度微调。",
-    "md5":  "c1b804e39df4b6459d1cd6e6494e740b",
+    "versionCode":  47,
+    "versionName":  "1.9.25",
+    "changelog":  "1. 应用用量进入 APP 即加载，并 15 秒实时刷新；2. 设备信息 1 秒刷新；3. 优化左右横滑流畅度，修复划回主界面的卡顿与延迟；4. 恢复背景图片原生曝光。",
+    "md5":  "062c55f8fcd8c7c11fdcf9de1c68244d",
     "urls":  [
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.24/bodao-v1.9.24.apk",
-                 "https://github.com/f6812/yumo/releases/download/v1.9.24/bodao-v1.9.24.apk",
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.24.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.24.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.25.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.25.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.25/bodao-v1.9.25.apk",
+                 "https://github.com/f6812/yumo/releases/download/v1.9.25/bodao-v1.9.25.apk"
              ]
 }
