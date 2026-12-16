@@ -1,12 +1,13 @@
 {
-    "versionCode":  47,
-    "versionName":  "1.9.25",
-    "changelog":  "1. 应用用量进入 APP 即加载，并 15 秒实时刷新；2. 设备信息 1 秒刷新；3. 优化左右横滑流畅度，修复划回主界面的卡顿与延迟；4. 恢复背景图片原生曝光。",
-    "md5":  "062c55f8fcd8c7c11fdcf9de1c68244d",
+    "versionCode":  200,
+    "versionName":  "2.0.0",
+    "changelog":  "2.0.0（整合版）：四 APP 合一（波导助手 / 一苇 / 拾云盘搜 / 朝暮拾光）；统一云端备份（四模块独立文件，PBKDF2+AES-256-GCM，自动同步，可导入波导旧备份）；盘搜蓝 / 签到紫配色；一苇云备份已移除；验证弹窗改玻璃卡片。修复：物联卡号与页面设置镜像到原生并固定本地服务端口（不再频繁重输卡号）；用量/设置页返回主界面的灰纱遮罩；回桌面后最近任务不显示；小黑盒补回登录入口。新增：朝暮拾光「百度网盘」签到（网页成长值签到 + 每日答题 + APP 日历签到，应用内登录百度账号）。",
+    "md5":  "26738b6aa28e8230939a5d9a621e05b6",
+    "sha256":  "a8eec8cef38c29860a5c42446b183c42cffc1c7870f5aeeb728e00b08f8f261c",
+    "size":  22065304,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.25.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v1.9.25.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v1.9.25/bodao-v1.9.25.apk",
-                 "https://github.com/f6812/yumo/releases/download/v1.9.25/bodao-v1.9.25.apk"
-             ]
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.0/bodao-v2.0.0.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.0/bodao-v2.0.0.apk"
+             ],
+    "publishedAt":  "2026-12-17 00:16:08"
 }
