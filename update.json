@@ -1,17 +1,17 @@
 {
-    "versionCode":  201,
-    "versionName":  "2.0.1",
-    "changelog":  "2.0.1：①安装包瘦身：清理 12 张页面已不再引用的旧壁纸图（流动背景在用的 10 张保留），22.0MB → 11.3MB，下载更快；②下载加速：新增 jsDelivr（fastly / cdn）、gh-proxy.com、ghproxy.net 镜像，检查更新也加了 gh-proxy 源，Updater 自动测速择优、慢了换源；③朝暮拾光「百度网盘」签到图标改为官方图标（首页卡片与签到页标题栏）。2.0.0 起的整合内容：四 APP 合一（波导助手 / 一苇 / 拾云盘搜 / 朝暮拾光）；统一云端备份（四模块独立文件，PBKDF2+AES-256-GCM，自动同步，可导入波导旧备份）；盘搜蓝 / 签到紫配色；一苇云备份已移除；验证弹窗改玻璃卡片；修复物联卡号频繁重输（页面设置镜像到原生 + 本地服务固定端口）、用量/设置页返回主界面的灰纱遮罩、回桌面后最近任务不显示、小黑盒补回登录入口；新增百度网盘签到（网页成长值签到 + 每日答题 + APP 日历签到，应用内登录百度账号）。",
-    "md5":  "f450cce93bf5a26b1f28353ed40c910f",
-    "sha256":  "aad2be52deb5225f0125ae4fbbdd248fa3957ed1f5c957cbc3a0c0627faa7e27",
+    "versionCode":  202,
+    "versionName":  "2.0.2",
+    "changelog":  "2.0.2：万象API 登录保活增强 —— 开启自动签到后常驻前台服务，每 4 分钟刷新一次会话 + 10 分钟系统闹钟兜底，减少「登录很快失效、要反复登录」；关闭自动签到即自动停止（期间有一条静默常驻通知，无声音、不角标）；应用内登录等待超时统一延长到 15 分钟（万象API / 小黑盒 / IT之家）；万象API 页面保活说明同步更新。",
+    "md5":  "0d21f3d927675c6bca8d4e4fa512d39f",
+    "sha256":  "34fa5ea4d98a86b78c56ce2c4ac172b15fe86681bc88285c29fc834d67dd5b7b",
     "size":  11804031,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.1.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.1.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.2.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.2.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk"
              ],
-    "publishedAt":  "2026-12-17 00:31:32"
+    "publishedAt":  "2026-12-17 07:37:37"
 }
