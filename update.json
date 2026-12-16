@@ -1,17 +1,17 @@
 {
-    "versionCode":  202,
-    "versionName":  "2.0.2",
-    "changelog":  "2.0.2：万象API 登录保活增强 —— 开启自动签到后常驻前台服务，每 4 分钟刷新一次会话 + 10 分钟系统闹钟兜底，减少「登录很快失效、要反复登录」；关闭自动签到即自动停止（期间有一条静默常驻通知，无声音、不角标）；应用内登录等待超时统一延长到 15 分钟（万象API / 小黑盒 / IT之家）；万象API 页面保活说明同步更新。",
-    "md5":  "0d21f3d927675c6bca8d4e4fa512d39f",
-    "sha256":  "34fa5ea4d98a86b78c56ce2c4ac172b15fe86681bc88285c29fc834d67dd5b7b",
+    "versionCode":  203,
+    "versionName":  "2.0.3",
+    "changelog":  "2.0.3：朝暮拾光自动签到修复 —— ①进入 App / 朝暮拾光就自动补签「今天还没签」的应用，每次进入都会补，不再只跑一次；②签到请求改为显式走能上外网的网络（手机连着无外网的随身 WiFi 时，百度网盘 / 小黑盒等也不会再因请求超时而自动签到失败）；③自动签到完成后首页卡片与百度网盘页（状态、成长值、记录）自动刷新；④去掉「使用说明」卡片；不增加一键签到按钮（按要求改为进 App 自动签）。",
+    "md5":  "bc71fd1906ffabb8058625171aa37a1a",
+    "sha256":  "ea10acf7831f8e7310a9d4cc2b7d695bacbfbd4bdc2db736a5ebba0d35d8654f",
     "size":  11804031,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.2.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.2.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.2/bodao-v2.0.2.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.3.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.3.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk"
              ],
-    "publishedAt":  "2026-12-17 07:37:37"
+    "publishedAt":  "2026-12-17 07:44:27"
 }
