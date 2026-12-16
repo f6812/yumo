@@ -1,13 +1,17 @@
 {
-    "versionCode":  200,
-    "versionName":  "2.0.0",
-    "changelog":  "2.0.0（整合版）：四 APP 合一（波导助手 / 一苇 / 拾云盘搜 / 朝暮拾光）；统一云端备份（四模块独立文件，PBKDF2+AES-256-GCM，自动同步，可导入波导旧备份）；盘搜蓝 / 签到紫配色；一苇云备份已移除；验证弹窗改玻璃卡片。修复：物联卡号与页面设置镜像到原生并固定本地服务端口（不再频繁重输卡号）；用量/设置页返回主界面的灰纱遮罩；回桌面后最近任务不显示；小黑盒补回登录入口。新增：朝暮拾光「百度网盘」签到（网页成长值签到 + 每日答题 + APP 日历签到，应用内登录百度账号）。",
-    "md5":  "26738b6aa28e8230939a5d9a621e05b6",
-    "sha256":  "a8eec8cef38c29860a5c42446b183c42cffc1c7870f5aeeb728e00b08f8f261c",
-    "size":  22065304,
+    "versionCode":  201,
+    "versionName":  "2.0.1",
+    "changelog":  "2.0.1：①安装包瘦身：清理 12 张页面已不再引用的旧壁纸图（流动背景在用的 10 张保留），22.0MB → 11.3MB，下载更快；②下载加速：新增 jsDelivr（fastly / cdn）、gh-proxy.com、ghproxy.net 镜像，检查更新也加了 gh-proxy 源，Updater 自动测速择优、慢了换源；③朝暮拾光「百度网盘」签到图标改为官方图标（首页卡片与签到页标题栏）。2.0.0 起的整合内容：四 APP 合一（波导助手 / 一苇 / 拾云盘搜 / 朝暮拾光）；统一云端备份（四模块独立文件，PBKDF2+AES-256-GCM，自动同步，可导入波导旧备份）；盘搜蓝 / 签到紫配色；一苇云备份已移除；验证弹窗改玻璃卡片；修复物联卡号频繁重输（页面设置镜像到原生 + 本地服务固定端口）、用量/设置页返回主界面的灰纱遮罩、回桌面后最近任务不显示、小黑盒补回登录入口；新增百度网盘签到（网页成长值签到 + 每日答题 + APP 日历签到，应用内登录百度账号）。",
+    "md5":  "f450cce93bf5a26b1f28353ed40c910f",
+    "sha256":  "aad2be52deb5225f0125ae4fbbdd248fa3957ed1f5c957cbc3a0c0627faa7e27",
+    "size":  11804031,
     "urls":  [
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.0/bodao-v2.0.0.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.0/bodao-v2.0.0.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.1.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.1.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.1/bodao-v2.0.1.apk"
              ],
-    "publishedAt":  "2026-12-17 00:16:08"
+    "publishedAt":  "2026-12-17 00:31:32"
 }
