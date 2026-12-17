@@ -1,17 +1,19 @@
 {
-    "versionCode":  207,
-    "versionName":  "2.0.7",
-    "changelog":  "2.0.7：① 全模块统一模板，顶部标题都是「波导助手」+ 模块状态行；电池健康报告按同一模板重排（右上角新增重新选择按钮），文案明确「本地解析，不允许上传」。② 检查更新：点击立即有反馈，耗时从 ~9.5 秒降到 ~2 秒（有结果后不再等超时源）；进入 App 就自动检查更新（不管停在哪个模块），有新版发系统通知；回前台超过 10 分钟自动补查。③ 用量页面刷新提速：实时 3 秒一档、月累计/套餐等慢接口 60 秒一档，弱网不叠加请求；离开设备热点后设备轮询自动退避（15 秒一轮）；冷启动先用上次数据铺屏，状态栏不再闪「查询中」；「应用用量」页打开先用上次结果立刻显示（约 30–50 ms，之前要等原生查询 5–9 秒），后台查完最新再覆盖；应用用量后台轮询只在面板打开时运行。",
-    "md5":  "d07a1af86d7534007ff68a7da2f8a804",
-    "sha256":  "7e7b287543af6bf9a1a7b4c8171f1a8679e73a024fa72186702cfe670b910d04",
-    "size":  11824737,
+    "versionCode":  208,
+    "versionName":  "2.0.8",
+    "changelog":  "v2.0.8\n· 电池健康报告：页头恢复模块自己的名字（朝暮拾光 / 电池健康报告各用各的），新增柔光玻璃外观（薄荷绿柔光背景 + 半透明玻璃卡片 + 白边高光）\n· 电池历史记录加入统一云端备份（第 5 个模块）：同步采用「合并 + 覆盖」——本机与云端历史取并集去重、按时间倒序写回本机，再用合并结果覆盖云端；清空历史会同步清空云端；进入 App / 打开电池页 / 解析完报告都会自动合并\n· 云端备份面板升级为五模块（含电池健康报告），全部备份 / 全部恢复同步支持\n· 下载源优化：新增 gcore.jsdelivr.net 与 testingcf.jsdelivr.net 镜像；全新下载改为并行分片（4 条连接 × 多源、每片 1MB，失败只换源重下该片），单流限速时总吞吐更高；续传与失败回退单流逻辑保留",
+    "md5":  "cfb2dfd5696d05f631158d9fc1f3cad2",
+    "sha256":  "2c9304d31e47f50b6d958a72339fb8388cf506c03d0e046a8a31242e87ea9684",
+    "size":  11837325,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.7.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.7.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk"
              ],
-    "publishedAt":  "2026-12-17 23:33:19"
+    "publishedAt":  "2026-12-18 00:04:52"
 }
