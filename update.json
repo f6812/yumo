@@ -1,19 +1,19 @@
 {
-  "versionCode": 209,
-  "versionName": "2.0.8",
-  "changelog": "临时测试（versionCode 209，用于验证并行下载，稍后恢复 208）",
-  "md5": "cfb2dfd5696d05f631158d9fc1f3cad2",
-  "sha256": "2c9304d31e47f50b6d958a72339fb8388cf506c03d0e046a8a31242e87ea9684",
-  "size": 11837325,
-  "urls": [
-    "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
-    "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
-    "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
-    "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
-    "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
-    "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
-    "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
-    "https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk"
-  ],
-  "publishedAt": "2026-12-18 00:04:52"
+    "versionCode":  208,
+    "versionName":  "2.0.8",
+    "changelog":  "v2.0.8\n· 电池健康报告：页头恢复模块自己的名字（朝暮拾光 / 电池健康报告各用各的），新增柔光玻璃外观（薄荷绿柔光背景 + 半透明玻璃卡片 + 白边高光）\n· 电池历史记录加入统一云端备份（第 5 个模块）：同步采用「合并 + 覆盖」——本机与云端历史取并集去重、按时间倒序写回本机，再用合并结果覆盖云端；清空历史会同步清空云端；进入 App / 打开电池页 / 解析完报告都会自动合并\n· 云端备份面板升级为五模块（含电池健康报告），全部备份 / 全部恢复同步支持\n· 下载源优化：新增 gcore.jsdelivr.net 与 testingcf.jsdelivr.net 镜像；全新下载改为并行分片（4 条连接 × 可用源、每片 1MB，失败只换源重下该片）；测速探测改为共享 6.5 秒截止时间，不再被死源拖到 20 秒以上",
+    "md5":  "cf31950d1471cb7ef4b959f7c59b611c",
+    "sha256":  "2a8893c5800192f773c3edfe5a6dce2679698bfd27e6d796a70f628085541fe8",
+    "size":  11837325,
+    "urls":  [
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.8.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.8/bodao-v2.0.8.apk"
+             ],
+    "publishedAt":  "2026-12-18 00:15:06"
 }
