@@ -1,17 +1,17 @@
 {
-    "versionCode":  206,
-    "versionName":  "2.0.6",
-    "changelog":  "2.0.6：新增第 5 个模块「电池健康报告」—— 选择手机系统生成的 bug 报告（小米/红米 MIUI/debug_log 的 bugreport-xxx.zip、荣耀/华为错误报告、vivo 等，zip 或 txt 均可、无需解压），本地解析出设计容量、满充容量、循环次数和健康度%，带评级与最近 8 次历史；完全离线、不上传。左上角图标可在 5 个模块间切换。",
-    "md5":  "3ab07a1d6e8e67b80048081a8921d8eb",
-    "sha256":  "fc8c12bf1ed26e41c5454c945141a6fe4ae21a9a407977460056a04b8028ec21",
+    "versionCode":  207,
+    "versionName":  "2.0.7",
+    "changelog":  "2.0.7：① 全模块统一模板，顶部标题都是「波导助手」+ 模块状态行；电池健康报告按同一模板重排（右上角新增重新选择按钮），并明确「本地解析，不允许上传」。② 检查更新：点击立即有反馈，耗时从 ~9.5 秒降到 ~2 秒；进入 App 就自动检查更新（不管停在哪个模块），有新版发系统通知。③ 用量页面刷新提速：实时 3 秒一档、月累计/套餐/历史 60 秒一档，弱网不叠加请求；离开设备热点后设备轮询自动退避，不再每秒三次超时请求；冷启动先用上次数据铺屏，状态栏不再闪「查询中」；应用用量页先回推上次结果再后台更新。",
+    "md5":  "611ccbbbd7ffdbdc7bf2479c7edb7043",
+    "sha256":  "ebc490fcb6f026dd404d0abb64324bd1c88956d12a3f404331d737969b61e0cb",
     "size":  11824737,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.6.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.6.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.7.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.7.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.7/bodao-v2.0.7.apk"
              ],
-    "publishedAt":  "2026-12-17 23:07:16"
+    "publishedAt":  "2026-12-17 23:26:59"
 }
