@@ -1,17 +1,17 @@
 {
-    "versionCode":  205,
-    "versionName":  "2.0.5",
-    "changelog":  "2.0.5：小黑盒签到真正修好 —— 实测小黑盒 /task/sign_v3/* 会拒绝网页端 hkey（返回「非法的请求」），现在一律优先走 App 签名通道（hkey 签名服务），只要 Cookie 里有 pkey 就能自动签到（无需 x_xhh_tokenid），网页通道仅作兜底；用真实小黑盒账号在模拟器验证通过（自动签到、成长值/H 币、记录、连签）。小黑盒页文案也改成「登录小黑盒」应用内登录为主，手动粘贴 Cookie 作为备用。",
-    "md5":  "df9281fe43548ffc76c653d1ec67cada",
-    "sha256":  "e5e1c63baf2b81478065d1c7df05a0daa531e9eca9319ddd63b5bb90ef515948",
-    "size":  11804031,
+    "versionCode":  206,
+    "versionName":  "2.0.6",
+    "changelog":  "2.0.6：新增第 5 个模块「电池健康报告」—— 选择手机系统生成的 bug 报告（小米/红米 MIUI/debug_log 的 bugreport-xxx.zip、荣耀/华为错误报告、vivo 等，zip 或 txt 均可、无需解压），本地解析出设计容量、满充容量、循环次数和健康度%，带评级与最近 8 次历史；完全离线、不上传。左上角图标可在 5 个模块间切换。",
+    "md5":  "3ab07a1d6e8e67b80048081a8921d8eb",
+    "sha256":  "fc8c12bf1ed26e41c5454c945141a6fe4ae21a9a407977460056a04b8028ec21",
+    "size":  11824737,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.5.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.5.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.5/bodao-v2.0.5.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.5/bodao-v2.0.5.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.5/bodao-v2.0.5.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.5/bodao-v2.0.5.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.6.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.6.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.6/bodao-v2.0.6.apk"
              ],
-    "publishedAt":  "2026-12-17 22:28:59"
+    "publishedAt":  "2026-12-17 23:07:16"
 }
