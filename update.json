@@ -1,17 +1,17 @@
 {
-    "versionCode":  203,
-    "versionName":  "2.0.3",
-    "changelog":  "2.0.3：朝暮拾光自动签到修复 —— ①进入 App / 朝暮拾光就自动补签「今天还没签」的应用，每次进入都会补，不再只跑一次；②签到请求改为显式走能上外网的网络（手机连着无外网的随身 WiFi 时，百度网盘 / 小黑盒等也不会再因请求超时而自动签到失败）；③自动签到完成后首页卡片与百度网盘页（状态、成长值、记录）自动刷新；④去掉「使用说明」卡片；不增加一键签到按钮（按要求改为进 App 自动签）。",
-    "md5":  "bc71fd1906ffabb8058625171aa37a1a",
-    "sha256":  "ea10acf7831f8e7310a9d4cc2b7d695bacbfbd4bdc2db736a5ebba0d35d8654f",
+    "versionCode":  204,
+    "versionName":  "2.0.4",
+    "changelog":  "2.0.4：①小黑盒签到修复 —— 网页接口参数/UA 对齐小黑盒当前网页端，并自动改用 App 签名通道（hkey 签名服务，Cookie 里有 x_xhh_tokenid 就直接走 App 接口），不再误报「网页端签到接口不可用」；②取消常驻通知 —— 删除万象API 保活前台服务，改为进程内每 4 分钟静默保活 + 后台每 5 分钟闹钟兜底，状态栏不再有任何常驻通知（旧通知渠道一并清除）。",
+    "md5":  "93e89f1bcb10c44d1a7d20cc447e5b62",
+    "sha256":  "24016701e028d168bc9e7734e2e012298e84bd85ee594677522c784ab49088f1",
     "size":  11804031,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.3.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.3.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.0.3/bodao-v2.0.3.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.4.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.4.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.4/bodao-v2.0.4.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.4/bodao-v2.0.4.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.4/bodao-v2.0.4.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.4/bodao-v2.0.4.apk"
              ],
-    "publishedAt":  "2026-12-17 07:44:27"
+    "publishedAt":  "2026-12-17 08:18:59"
 }
