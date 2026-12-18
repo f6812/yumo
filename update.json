@@ -1,19 +1,19 @@
 {
-  "versionCode": 210,
-  "versionName": "2.0.9",
-  "changelog": "临时测试（210，验证安装回执提示，稍后恢复 209）",
-  "md5": "b8a5c9d83e6fb5c767d9c45ca116b003",
-  "sha256": "4b3228e9e8e21db3a3d692d5eff525c236c36b1fa489e60b43acf8b445865d95",
-  "size": 11837325,
-  "urls": [
-    "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
-    "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
-    "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
-    "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
-    "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk",
-    "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk",
-    "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk",
-    "https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk"
-  ],
-  "publishedAt": "2026-12-18 08:14:36"
+    "versionCode":  209,
+    "versionName":  "2.0.9",
+    "changelog":  "v2.0.9\n· 修复更新下载到 100% 后不弹安装、过一会只能重试：提交安装后持续跟踪系统回执（installStage / installMsg），按钮与横幅明确显示「请在系统弹窗点安装 / 已调起系统安装器 / 安装被阻止 / 已取消」等原因，并可一键重试\n· 系统 4 秒内没回状态（部分 ROM 不回执）自动改走 ACTION_VIEW 安装器兜底；确认框拉不起来也会立刻兜底\n· 安装请求超时不再报「安装失败：timeout」，改为提示可重试；安装提交加了互斥，避免连点创建多个会话\n· 其余同 v2.0.8（电池页柔光玻璃、电池历史云备份合并 + 覆盖、更新下载并行分片）",
+    "md5":  "b8a5c9d83e6fb5c767d9c45ca116b003",
+    "sha256":  "4b3228e9e8e21db3a3d692d5eff525c236c36b1fa489e60b43acf8b445865d95",
+    "size":  11837325,
+    "urls":  [
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
+                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
+                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.0.9.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.0.9/bodao-v2.0.9.apk"
+             ],
+    "publishedAt":  "2026-12-18 08:14:36"
 }
