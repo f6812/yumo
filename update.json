@@ -1,19 +1,19 @@
 {
-    "versionCode":  210,
-    "versionName":  "2.1.0",
-    "changelog":  "v2.1.0\n· 拾云盘搜新增「刮削」模块：登录网盘后浏览影视目录，匹配 TMDB，批量重命名视频文件/文件夹，并把 NFO、海报、背景、Logo、分集 NFO/剧照写入网盘目录\n· 设置新增「网盘账号」集合：支持百度、夸克、UC、115 四家网盘，扫码登录与粘贴 Cookie 登录均可，验证登录状态后保存账号\n· 刮削命名规则：电影「片名 (年份).ext」、剧集「剧名 - S01E01 - 集名.ext」，自动识别 SxxEyy/第x集/EPxx 等集号，支持整目录整理与分集元数据\n· 签到页面优化已登录状态显示与登录失效提示\n· 电池页优化历史折叠、记录删除与云备份覆盖",
-    "md5":  "d67b2b4404d291575b6b4f98f8f8338f",
-    "sha256":  "e81048a1116c72a98e81881ba3e1141c6139a3ee08780f2f62b3858c5f7bd864",
-    "size":  11903712,
+    "versionCode":  211,
+    "versionName":  "2.1.1",
+    "changelog":  "1. 刮削整理支持先扫描生成清单，逐项核对/修改匹配后再执行；支持多文件夹和单视频。\n2. 有文件夹的资源直接原地重命名整理，单视频才新建文件夹；修复分集元数据按旧路径重建源文件夹的问题。\n3. 文件命名统一：剧集「剧名 - S01E01 [质量标签]」，文件夹带 [tmdbid-编号]，质量标签保留。\n4. 整理清单布局整理，开始整理按钮移到右上角；增加扫描、整理和元数据写入进度条。\n5. 115 网盘新增全局安全限速、批量重命名与 1 小时风控冷却。",
+    "md5":  "97037e042d5d88053f051b959166fd34",
+    "sha256":  "328c9e83bbd6de95a7356a6b79ba2ff26f95bc0b95a955fed0610579e6165656",
+    "size":  11928363,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.0.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.0.apk",
-                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.0.apk",
-                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.0.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.1.0/bodao-v2.1.0.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.1.0/bodao-v2.1.0.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.1.0/bodao-v2.1.0.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.1.0/bodao-v2.1.0.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.1.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.1.apk",
+                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.1.apk",
+                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.1.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.1.1/bodao-v2.1.1.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.1.1/bodao-v2.1.1.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.1.1/bodao-v2.1.1.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.1.1/bodao-v2.1.1.apk"
              ],
-    "publishedAt":  "2026-12-18 23:38:52"
+    "publishedAt":  "2026-12-19 23:53:26"
 }
