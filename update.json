@@ -1,19 +1,19 @@
 {
-    "versionCode":  212,
-    "versionName":  "2.1.2",
-    "changelog":  "1. 移除「刮削整理」功能及相关入口、设置与底层代码（刮削功能已迁移为独立 Windows 工具「拾云刮削」）。\n2. 保留网盘账号登录（扫码 / Cookie）与分享转存功能。",
-    "md5":  "5bd651d533fb8c18bd8e8300b5e5f478",
-    "sha256":  "0bce1aabe2f9ef4c089ba66200d353c12b644578c7098292a3c8976997049632",
-    "size":  11875116,
+    "versionCode":  220,
+    "versionName":  "2.2.0",
+    "changelog":  "一苇模块 2.2.0 改版：\n1. 参照「行测小助理」重构首页工作台，新增试卷判分与备考计时器入口，保留成绩录入/估分、历史归档、薄弱模块分析、专项训练与计分方案库。\n2. 试卷判分：内置 100 套试卷标准答案（纯答案），支持答题卡作答、按试卷与模块判分、成绩页正确率与答题卡着色，点题号仅做「我的答案 / 参考答案」字母对照。\n3. 备考计时器：默认 120 分钟建议配时，支持 ±1 分钟调整、自定义模块（最多 15 个）、拖动排序、预设、正向秒表、暂停/继续、模块切换、考场时钟表盘（指针/翻页/双显等）与长按结束训练报告。\n4. 原有成绩记录、计分方案等本地数据完整保留。",
+    "md5":  "035552e095194faac51c4716964570e4",
+    "sha256":  "370742ed2ffd0713b7116a76cc415102e61821b3ac7434363e2056d3eefefc6e",
+    "size":  11907884,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.2.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.2.apk",
-                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.2.apk",
-                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.1.2.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.1.2/bodao-v2.1.2.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.1.2/bodao-v2.1.2.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.1.2/bodao-v2.1.2.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.1.2/bodao-v2.1.2.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.0.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.0.apk",
+                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.0.apk",
+                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.0.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.2.0/bodao-v2.2.0.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.2.0/bodao-v2.2.0.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.2.0/bodao-v2.2.0.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.2.0/bodao-v2.2.0.apk"
              ],
-    "publishedAt":  "2026-12-20 11:16:58"
+    "publishedAt":  "2026-12-23 00:35:39"
 }
