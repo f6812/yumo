@@ -1,19 +1,19 @@
 {
-    "versionCode":  221,
-    "versionName":  "2.2.1",
-    "changelog":  "一苇模块 2.2.1：\n1. 计时器表盘精简为「双显」「圆形表盘」两种，旧配置自动兼容。\n2. 试卷答案库按花生/超格/粉笔三品牌分组；未标品牌的 24 套归入花生，粉笔 12 套本地题库缺失并在分组内如实列出。\n3. 去掉「工具」「记录」模块，历史模考记录移入成绩分析页查看，每条记录支持二次确认删除并同步更新统计。\n4. 一苇云端备份统一接入波导助手 UniBackup：共用 WebDAV 配置、加密与 ub-yiwei-*.json 快照，进入应用自动比对恢复、数据变更节流上传，旧本地数据不丢。\n5. 判分交卷后自动进入成绩分析（模块正确率、薄弱点），原成绩页与答题卡对照保留。\n6. 界面细节优化：品牌分组紧凑展示、判分入口右移缩小、成绩分析对比范围固定全范围、备份状态仅用右上角圆点表示。",
-    "md5":  "bacd775bffa36b310a9a327b21d2819f",
-    "sha256":  "65addbf8c85770c75e19cfcd898de86ebf37d31e158e3353c9a53bc30a07f82b",
-    "size":  11891500,
+    "versionCode":  223,
+    "versionName":  "2.2.3",
+    "changelog":  "波导助手 2.2.3 · 12 月 25 日维护更新\n\n朝暮拾光\n1. 换用暖橙主题和日出图标，五项签到按单列展示，今日进度、账号状态和签到结果分开显示。\n2. 整理自动签到时间、分项开关及全部开关，统一详情、登录、记录和弹窗样式。\n3. 优化小黑盒网页登录、短信验证码及人机验证流程。百度网盘 App 日历签到提交后回查结果，未确认不计成功；切换账号时清理旧状态，隐藏网盘任务卡。\n\n一苇\n1. 改为计时、判分、概览、工具四栏，更新蓝白主题和帆船图标。概览集中展示最近模考、答题卡、薄弱模块、成绩趋势和历史记录。\n2. 新增官媒搜索与全文高亮、百化分正反向练习与本地续练、842 条高频成语离线检索。\n3. 集中计时和专项训练入口，支持直接开始、恢复未结束记录和长按结束查看报告。关闭计时振动，优化系统返回键及小屏布局。\n\n波导设备与用量\n1. 用量默认显示今日全部应用，页面可见时每 5 秒刷新当天数据，支持手动刷新和区间切换；修复跨日、快速切换、权限变化及查询超时引起的数据显示问题。\n2. 修复设置页操作提示被遮挡的问题，关机增加重复点击保护和超时提示，区分设备确认、平台受理和不支持的情况，提供设备管理页入口。",
+    "md5":  "ad3dcba0eb42e56c281377bba0a7c8a4",
+    "sha256":  "47544e44fa5b5f8df791ba1a2391331417f7cdb95c0ed1ba3534d3b5e46c67a2",
+    "size":  11934345,
     "urls":  [
-                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.1.apk",
-                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.1.apk",
-                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.1.apk",
-                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.1.apk",
-                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.2.1/bodao-v2.2.1.apk",
-                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.2.1/bodao-v2.2.1.apk",
-                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.2.1/bodao-v2.2.1.apk",
-                 "https://github.com/f6812/yumo/releases/download/v2.2.1/bodao-v2.2.1.apk"
+                 "https://fastly.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.3.apk",
+                 "https://cdn.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.3.apk",
+                 "https://gcore.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.3.apk",
+                 "https://testingcf.jsdelivr.net/gh/f6812/yumo@main/bodao-v2.2.3.apk",
+                 "https://gh-proxy.com/https://github.com/f6812/yumo/releases/download/v2.2.3/bodao-v2.2.3.apk",
+                 "https://ghproxy.net/https://github.com/f6812/yumo/releases/download/v2.2.3/bodao-v2.2.3.apk",
+                 "https://ghfast.top/https://github.com/f6812/yumo/releases/download/v2.2.3/bodao-v2.2.3.apk",
+                 "https://github.com/f6812/yumo/releases/download/v2.2.3/bodao-v2.2.3.apk"
              ],
-    "publishedAt":  "2026-12-23 14:07:10"
+    "publishedAt":  "2026-12-25 13:58:07"
 }
